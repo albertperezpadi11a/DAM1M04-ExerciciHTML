@@ -1,0 +1,19 @@
+/* 
+El :root es para poner variable globales de color, tamaño, etc. que se pueden reutilizar en todo el CSS.
+La carpeta fonts esta copiada del strata, si es necesario cambiar lo que sea o eliminarlo, se puede hacer.
+A TENER EN CUENTA:
+NO UTILIZAR GRID
+USAR RUTAS RELATIVAS
+ORGANIZAR ELS CSS CON CRITERIOS DE REUTILIZACIÓN. */
+:root{
+    --color1: #000000;
+    --color2: #ffffff;
+    --color3: #ff0000;
+    --color4: #00ff00;
+    --color5: #0000ff;
+    --color6: #ffff00;
+    --color7: #00ffff;
+    --color8: #ff00ff;
+    --color9: #c0c0c0;
+    --color10: #808080;
+}
