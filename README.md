@@ -4,5 +4,5 @@
 Al llarg de la seva trajectòria, han publicat àlbums icònics com *Finisterra* o *Gaia*, i s'han convertit en un dels referents més importants del rock en espanyol amb èxits tan coneguts com *"Fiesta Pagana"* o *"Molinos de viento"*.
 
 ## Integrants del projecte
-Sergio Albornoz
-Albert Pérez
+* Sergio Albornoz
+* Albert Pérez
